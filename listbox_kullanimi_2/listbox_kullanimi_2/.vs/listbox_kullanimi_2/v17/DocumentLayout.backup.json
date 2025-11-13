@@ -1,0 +1,53 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Enes\\Desktop\\2024-2025 Bahar D\u00F6nemi\\Bahar G\u00F6rsel 3\\listbox_kullanimi_2\\listbox_kullanimi_2\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{6F8BE89C-5F21-4A93-A828-433B1241973E}|listbox_kullanimi_2.csproj|c:\\users\\enes\\desktop\\2024-2025 bahar d\u00F6nemi\\bahar g\u00F6rsel 3\\listbox_kullanimi_2\\listbox_kullanimi_2\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{6F8BE89C-5F21-4A93-A828-433B1241973E}|listbox_kullanimi_2.csproj|solutionrelative:mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6F8BE89C-5F21-4A93-A828-433B1241973E}|listbox_kullanimi_2.csproj|c:\\users\\enes\\desktop\\2024-2025 bahar d\u00F6nemi\\bahar g\u00F6rsel 3\\listbox_kullanimi_2\\listbox_kullanimi_2\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6F8BE89C-5F21-4A93-A828-433B1241973E}|listbox_kullanimi_2.csproj|solutionrelative:mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 1,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedHeight": 238,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "MainWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\Enes\\Desktop\\2024-2025 Bahar D\u00F6nemi\\Bahar G\u00F6rsel 3\\listbox_kullanimi_2\\listbox_kullanimi_2\\MainWindow.xaml",
+              "RelativeDocumentMoniker": "MainWindow.xaml",
+              "ToolTip": "C:\\Users\\Enes\\Desktop\\2024-2025 Bahar D\u00F6nemi\\Bahar G\u00F6rsel 3\\listbox_kullanimi_2\\listbox_kullanimi_2\\MainWindow.xaml",
+              "RelativeToolTip": "MainWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-03-03T07:51:50.598Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "MainWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\Enes\\Desktop\\2024-2025 Bahar D\u00F6nemi\\Bahar G\u00F6rsel 3\\listbox_kullanimi_2\\listbox_kullanimi_2\\MainWindow.xaml.cs",
+              "RelativeDocumentMoniker": "MainWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\Enes\\Desktop\\2024-2025 Bahar D\u00F6nemi\\Bahar G\u00F6rsel 3\\listbox_kullanimi_2\\listbox_kullanimi_2\\MainWindow.xaml.cs",
+              "RelativeToolTip": "MainWindow.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-03T07:51:48.595Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+C:\Users\Enes\Desktop\2024-2025 Bahar Dönemi\Bahar Görsel 3\vki hesaplama\vki_hesaplama\vki_hesaplama\bin\Debug\vki_hesaplama.exe.config
+C:\Users\Enes\Desktop\2024-2025 Bahar Dönemi\Bahar Görsel 3\vki hesaplama\vki_hesaplama\vki_hesaplama\bin\Debug\vki_hesaplama.exe
+C:\Users\Enes\Desktop\2024-2025 Bahar Dönemi\Bahar Görsel 3\vki hesaplama\vki_hesaplama\vki_hesaplama\bin\Debug\vki_hesaplama.pdb
+C:\Users\Enes\Desktop\2024-2025 Bahar Dönemi\Bahar Görsel 3\vki hesaplama\vki_hesaplama\vki_hesaplama\obj\Debug\vki_hesaplama.csproj.AssemblyReference.cache
+C:\Users\Enes\Desktop\2024-2025 Bahar Dönemi\Bahar Görsel 3\vki hesaplama\vki_hesaplama\vki_hesaplama\obj\Debug\MainWindow.g.cs
+C:\Users\Enes\Desktop\2024-2025 Bahar Dönemi\Bahar Görsel 3\vki hesaplama\vki_hesaplama\vki_hesaplama\obj\Debug\App.g.cs
+C:\Users\Enes\Desktop\2024-2025 Bahar Dönemi\Bahar Görsel 3\vki hesaplama\vki_hesaplama\vki_hesaplama\obj\Debug\vki_hesaplama_MarkupCompile.cache
+C:\Users\Enes\Desktop\2024-2025 Bahar Dönemi\Bahar Görsel 3\vki hesaplama\vki_hesaplama\vki_hesaplama\obj\Debug\vki_hesaplama_MarkupCompile.lref
+C:\Users\Enes\Desktop\2024-2025 Bahar Dönemi\Bahar Görsel 3\vki hesaplama\vki_hesaplama\vki_hesaplama\obj\Debug\MainWindow.baml
+C:\Users\Enes\Desktop\2024-2025 Bahar Dönemi\Bahar Görsel 3\vki hesaplama\vki_hesaplama\vki_hesaplama\obj\Debug\vki_hesaplama.g.resources
+C:\Users\Enes\Desktop\2024-2025 Bahar Dönemi\Bahar Görsel 3\vki hesaplama\vki_hesaplama\vki_hesaplama\obj\Debug\vki_hesaplama.Properties.Resources.resources
+C:\Users\Enes\Desktop\2024-2025 Bahar Dönemi\Bahar Görsel 3\vki hesaplama\vki_hesaplama\vki_hesaplama\obj\Debug\vki_hesaplama.csproj.GenerateResource.cache
+C:\Users\Enes\Desktop\2024-2025 Bahar Dönemi\Bahar Görsel 3\vki hesaplama\vki_hesaplama\vki_hesaplama\obj\Debug\vki_hesaplama.csproj.CoreCompileInputs.cache
+C:\Users\Enes\Desktop\2024-2025 Bahar Dönemi\Bahar Görsel 3\vki hesaplama\vki_hesaplama\vki_hesaplama\obj\Debug\vki_hesaplama.exe
+C:\Users\Enes\Desktop\2024-2025 Bahar Dönemi\Bahar Görsel 3\vki hesaplama\vki_hesaplama\vki_hesaplama\obj\Debug\vki_hesaplama.pdb

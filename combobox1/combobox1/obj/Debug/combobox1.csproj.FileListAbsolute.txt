@@ -1,0 +1,15 @@
+E:\2024-2025 Bahar Orçun BAĞRA\Görsel Programlama 3\combobox1\combobox1\bin\Debug\combobox1.exe.config
+E:\2024-2025 Bahar Orçun BAĞRA\Görsel Programlama 3\combobox1\combobox1\bin\Debug\combobox1.exe
+E:\2024-2025 Bahar Orçun BAĞRA\Görsel Programlama 3\combobox1\combobox1\bin\Debug\combobox1.pdb
+E:\2024-2025 Bahar Orçun BAĞRA\Görsel Programlama 3\combobox1\combobox1\obj\Debug\combobox1.csproj.AssemblyReference.cache
+E:\2024-2025 Bahar Orçun BAĞRA\Görsel Programlama 3\combobox1\combobox1\obj\Debug\MainWindow.g.cs
+E:\2024-2025 Bahar Orçun BAĞRA\Görsel Programlama 3\combobox1\combobox1\obj\Debug\App.g.cs
+E:\2024-2025 Bahar Orçun BAĞRA\Görsel Programlama 3\combobox1\combobox1\obj\Debug\combobox1_MarkupCompile.cache
+E:\2024-2025 Bahar Orçun BAĞRA\Görsel Programlama 3\combobox1\combobox1\obj\Debug\combobox1_MarkupCompile.lref
+E:\2024-2025 Bahar Orçun BAĞRA\Görsel Programlama 3\combobox1\combobox1\obj\Debug\MainWindow.baml
+E:\2024-2025 Bahar Orçun BAĞRA\Görsel Programlama 3\combobox1\combobox1\obj\Debug\combobox1.g.resources
+E:\2024-2025 Bahar Orçun BAĞRA\Görsel Programlama 3\combobox1\combobox1\obj\Debug\combobox1.Properties.Resources.resources
+E:\2024-2025 Bahar Orçun BAĞRA\Görsel Programlama 3\combobox1\combobox1\obj\Debug\combobox1.csproj.GenerateResource.cache
+E:\2024-2025 Bahar Orçun BAĞRA\Görsel Programlama 3\combobox1\combobox1\obj\Debug\combobox1.csproj.CoreCompileInputs.cache
+E:\2024-2025 Bahar Orçun BAĞRA\Görsel Programlama 3\combobox1\combobox1\obj\Debug\combobox1.exe
+E:\2024-2025 Bahar Orçun BAĞRA\Görsel Programlama 3\combobox1\combobox1\obj\Debug\combobox1.pdb

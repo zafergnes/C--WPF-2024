@@ -1,0 +1,44 @@
+﻿<Window x:Class="listbox_kullanimi_2.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:listbox_kullanimi_2"
+        mc:Ignorable="d"
+        Title="MainWindow" Height="450" Width="800">
+    <Grid>
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition/>
+            <ColumnDefinition/>
+        </Grid.ColumnDefinitions>
+        <ListBox Grid.Row="0" Grid.Column="1">
+            <ListBoxItem Background="Aqua" Foreground="Black" FontWeight="Bold">
+                <StackPanel Orientation="Horizontal">
+                    <Image Source="inek.jpg" Height="30" Margin="5" ></Image>
+                    <TextBlock Text="İnek" FontSize="20" Margin="5"></TextBlock>
+                </StackPanel>                
+            </ListBoxItem>
+
+            <ListBoxItem Background="Aqua" Foreground="Black" FontWeight="Bold">
+                <StackPanel Orientation="Horizontal">
+                    <Image Source="at.jpg" Height="30" Margin="5" ></Image>
+                    <TextBlock Text="At" FontSize="20" Margin="5"></TextBlock>
+                </StackPanel>
+            </ListBoxItem>
+
+            <ListBoxItem Background="Aqua" Foreground="Black" FontWeight="Bold">
+                <StackPanel Orientation="Horizontal">
+                    <Image Source="tavsan.jpg" Height="30" Margin="5" ></Image>
+                    <TextBlock Text="Tavşan" FontSize="20" Margin="5"></TextBlock>
+                </StackPanel>
+            </ListBoxItem>
+
+            <ListBoxItem Background="Aqua" Foreground="Black" FontWeight="Bold">
+                <StackPanel Orientation="Horizontal">
+                    <Image Source="kopek.jpg" Height="30" Margin="5" ></Image>
+                    <TextBlock Text="Köpek" FontSize="20" Margin="5"></TextBlock>
+                </StackPanel>
+            </ListBoxItem>
+        </ListBox>
+    </Grid>
+</Window>

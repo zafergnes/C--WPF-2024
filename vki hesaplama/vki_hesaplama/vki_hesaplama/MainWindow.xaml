@@ -1,0 +1,35 @@
+﻿<Window x:Class="vki_hesaplama.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:vki_hesaplama"
+        mc:Ignorable="d"
+        Title="Vücut Kitle İndeksi Hesaplama" Height="450" Width="800">
+    <Grid>
+        <Grid>
+            <Grid.ColumnDefinitions>
+                <ColumnDefinition/>
+                <ColumnDefinition/>
+            </Grid.ColumnDefinitions>
+
+            <Grid.RowDefinitions>
+                <RowDefinition/>
+                <RowDefinition/>
+                <RowDefinition/>
+                <RowDefinition/>
+            </Grid.RowDefinitions>
+
+            <TextBlock Text="Boyunuzu Giriniz:" Margin="15" FontSize="18" />
+            <TextBlock Text="Kilonuzu Giriniz:" Margin="15" FontSize="18" Grid.Row="1" Grid.Column="0" />
+            
+            <TextBlock x:Name="tbSonuc" Text="" Margin="15" FontSize="18" Grid.Row="4" Grid.Column="0"/>
+
+            <TextBox x:Name="txtBoy" Margin="15" FontSize="15" Grid.Row="0" Grid.Column="1"/>
+            <TextBox x:Name="txtKilo" Margin="15" FontSize="15" Grid.Row="1" Grid.Column="1"/>
+           
+
+            <Button x:Name="btnHesapla" Content="Hesapla" Margin="15" FontSize="15" Grid.Row="2" Grid.Column="1" Click="btnHesapla_Click"/>
+        </Grid>
+    </Grid>
+</Window>

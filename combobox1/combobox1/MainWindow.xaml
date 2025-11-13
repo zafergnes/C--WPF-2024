@@ -1,0 +1,28 @@
+﻿<Window x:Class="combobox1.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:combobox1"
+        mc:Ignorable="d"
+        Title="MainWindow" Height="450" Width="800">
+    <Grid>
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition/>
+            <ColumnDefinition/>
+        </Grid.ColumnDefinitions>
+        <Grid.RowDefinitions>
+            <RowDefinition Height="80"/>
+            <RowDefinition Height="80"/>
+            <RowDefinition Height="80"/>
+            <RowDefinition />
+            <RowDefinition  />
+        </Grid.RowDefinitions>
+
+        <TextBox x:Name="txtVeri" Margin="10" />
+        <ComboBox x:Name="cbVeriler" Margin="10" Grid.Row="1" />
+        <Button x:Name="btnEkle" Margin="10" FontSize="20" Grid.Row="0" Grid.Column="1" Content="Ekle" Width="100" Click="btnEkle_Click" />
+        <Button x:Name="btnSil" Margin="10" FontSize="20"  Grid.Row="1" Grid.Column="1" Content="Sil" Width="100" Click="btnSil_Click" />
+        <Button x:Name="btnGuncelle" Margin="10" FontSize="20"  Grid.Row="2" Grid.Column="1" Content="Güncelle" Width="100" Height="70" Click="btnGuncelle_Click"  />
+    </Grid>
+</Window>

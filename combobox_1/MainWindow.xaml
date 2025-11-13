@@ -1,0 +1,42 @@
+﻿<Window x:Class="combobox_1.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:combobox_1"
+        mc:Ignorable="d"
+        Title="MainWindow" Height="450" Width="800">
+    <Grid>
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition Width="150"/>
+            <ColumnDefinition/>
+            <ColumnDefinition/>
+        </Grid.ColumnDefinitions>
+        <Grid.RowDefinitions>
+            <RowDefinition Height="50"/>
+            <RowDefinition Height="50"/>
+            <RowDefinition Height="50"/>
+            <RowDefinition Height="50"/>
+        </Grid.RowDefinitions>
+
+        <TextBlock Text="Yiyecek Seçiniz:" FontSize="15" Margin="10"/>
+        <TextBlock Text="İçecek Seçiniz:" FontSize="15" Grid.Row="1" Margin="10"/>
+
+        <TextBlock x:Name="tbSecilenyiyecek" Text="" FontSize="15" Grid.Column="2" Margin="10"/>
+        <TextBlock x:Name="tbSecilenicecek" Text="" FontSize="15" Grid.Row="1" Grid.Column="2" Margin="10"/>
+        <TextBlock x:Name="tbsonuc" Text="" FontSize="15" Grid.Row="2" Grid.Column="2" Margin="10"/>
+
+        <ComboBox x:Name="cbYiyecek" Margin="10" Grid.Column="1" SelectionChanged="cbYiyecek_SelectionChanged">
+            <ComboBoxItem>A Yiyecek</ComboBoxItem>
+            <ComboBoxItem>B Yiyecek</ComboBoxItem>
+            <ComboBoxItem>C Yiyecek</ComboBoxItem>
+        </ComboBox>
+
+        <ComboBox x:Name="cbIcecek" Margin="10" Grid.Column="1" Grid.Row="1" SelectionChanged="cbIcecek_SelectionChanged">
+            <ComboBoxItem>A İçecek</ComboBoxItem>
+            <ComboBoxItem>B İçecek</ComboBoxItem>
+            <ComboBoxItem>C İçecek</ComboBoxItem>
+        </ComboBox>
+        <Button x:Name="btnSec" Content="Hesapla" Margin="10" Grid.Column="1" Grid.Row="2" Click="btnSec_Click"/>
+    </Grid>
+</Window>

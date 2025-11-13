@@ -1,0 +1,30 @@
+C:\Users\Enes\source\repos\ucgen_bulma\ucgen_bulma\bin\Debug\ucgen_bulma.exe.config
+C:\Users\Enes\source\repos\ucgen_bulma\ucgen_bulma\bin\Debug\ucgen_bulma.exe
+C:\Users\Enes\source\repos\ucgen_bulma\ucgen_bulma\bin\Debug\ucgen_bulma.pdb
+C:\Users\Enes\source\repos\ucgen_bulma\ucgen_bulma\obj\Debug\ucgen_bulma.csproj.AssemblyReference.cache
+C:\Users\Enes\source\repos\ucgen_bulma\ucgen_bulma\obj\Debug\MainWindow.g.cs
+C:\Users\Enes\source\repos\ucgen_bulma\ucgen_bulma\obj\Debug\App.g.cs
+C:\Users\Enes\source\repos\ucgen_bulma\ucgen_bulma\obj\Debug\ucgen_bulma_MarkupCompile.cache
+C:\Users\Enes\source\repos\ucgen_bulma\ucgen_bulma\obj\Debug\ucgen_bulma_MarkupCompile.lref
+C:\Users\Enes\source\repos\ucgen_bulma\ucgen_bulma\obj\Debug\MainWindow.baml
+C:\Users\Enes\source\repos\ucgen_bulma\ucgen_bulma\obj\Debug\ucgen_bulma.g.resources
+C:\Users\Enes\source\repos\ucgen_bulma\ucgen_bulma\obj\Debug\ucgen_bulma.Properties.Resources.resources
+C:\Users\Enes\source\repos\ucgen_bulma\ucgen_bulma\obj\Debug\ucgen_bulma.csproj.GenerateResource.cache
+C:\Users\Enes\source\repos\ucgen_bulma\ucgen_bulma\obj\Debug\ucgen_bulma.csproj.CoreCompileInputs.cache
+C:\Users\Enes\source\repos\ucgen_bulma\ucgen_bulma\obj\Debug\ucgen_bulma.exe
+C:\Users\Enes\source\repos\ucgen_bulma\ucgen_bulma\obj\Debug\ucgen_bulma.pdb
+C:\Users\Enes\Desktop\2024-2025 Bahar Dönemi\Bahar Görsel 3\ucgen_bulma\ucgen_bulma\bin\Debug\ucgen_bulma.exe.config
+C:\Users\Enes\Desktop\2024-2025 Bahar Dönemi\Bahar Görsel 3\ucgen_bulma\ucgen_bulma\bin\Debug\ucgen_bulma.exe
+C:\Users\Enes\Desktop\2024-2025 Bahar Dönemi\Bahar Görsel 3\ucgen_bulma\ucgen_bulma\bin\Debug\ucgen_bulma.pdb
+C:\Users\Enes\Desktop\2024-2025 Bahar Dönemi\Bahar Görsel 3\ucgen_bulma\ucgen_bulma\obj\Debug\ucgen_bulma.csproj.AssemblyReference.cache
+C:\Users\Enes\Desktop\2024-2025 Bahar Dönemi\Bahar Görsel 3\ucgen_bulma\ucgen_bulma\obj\Debug\MainWindow.g.cs
+C:\Users\Enes\Desktop\2024-2025 Bahar Dönemi\Bahar Görsel 3\ucgen_bulma\ucgen_bulma\obj\Debug\App.g.cs
+C:\Users\Enes\Desktop\2024-2025 Bahar Dönemi\Bahar Görsel 3\ucgen_bulma\ucgen_bulma\obj\Debug\ucgen_bulma_MarkupCompile.cache
+C:\Users\Enes\Desktop\2024-2025 Bahar Dönemi\Bahar Görsel 3\ucgen_bulma\ucgen_bulma\obj\Debug\ucgen_bulma_MarkupCompile.lref
+C:\Users\Enes\Desktop\2024-2025 Bahar Dönemi\Bahar Görsel 3\ucgen_bulma\ucgen_bulma\obj\Debug\MainWindow.baml
+C:\Users\Enes\Desktop\2024-2025 Bahar Dönemi\Bahar Görsel 3\ucgen_bulma\ucgen_bulma\obj\Debug\ucgen_bulma.g.resources
+C:\Users\Enes\Desktop\2024-2025 Bahar Dönemi\Bahar Görsel 3\ucgen_bulma\ucgen_bulma\obj\Debug\ucgen_bulma.Properties.Resources.resources
+C:\Users\Enes\Desktop\2024-2025 Bahar Dönemi\Bahar Görsel 3\ucgen_bulma\ucgen_bulma\obj\Debug\ucgen_bulma.csproj.GenerateResource.cache
+C:\Users\Enes\Desktop\2024-2025 Bahar Dönemi\Bahar Görsel 3\ucgen_bulma\ucgen_bulma\obj\Debug\ucgen_bulma.csproj.CoreCompileInputs.cache
+C:\Users\Enes\Desktop\2024-2025 Bahar Dönemi\Bahar Görsel 3\ucgen_bulma\ucgen_bulma\obj\Debug\ucgen_bulma.exe
+C:\Users\Enes\Desktop\2024-2025 Bahar Dönemi\Bahar Görsel 3\ucgen_bulma\ucgen_bulma\obj\Debug\ucgen_bulma.pdb

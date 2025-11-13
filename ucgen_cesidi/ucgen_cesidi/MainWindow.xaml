@@ -1,0 +1,40 @@
+﻿<Window x:Class="ucgen_cesidi.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:ucgen_cesidi"
+        mc:Ignorable="d"
+        Title="MainWindow" Height="450" Width="900">
+    <Grid>
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition />
+            <ColumnDefinition />   
+        </Grid.ColumnDefinitions>
+        
+        <Grid.RowDefinitions>
+            <RowDefinition/> 
+            <RowDefinition/>
+            <RowDefinition/>
+            <RowDefinition/>
+            <RowDefinition/>
+        </Grid.RowDefinitions>
+
+        <TextBlock Text="1. Kenar Uzunluğunu Giriniz:" Margin="15" FontSize="18" />
+
+        <TextBlock Text="2. Kenar Uzunluğunu Giriniz:" Margin="15" FontSize="18" Grid.Row="1" Grid.Column="0"/>
+        
+        <TextBlock Text="3. Kenar Uzunluğunu Giriniz:" Margin="15" FontSize="18" Grid.Row="2" Grid.Column="0"/>
+
+        <TextBlock x:Name="tbSonuc" Text="" Margin="15" FontSize="18" Grid.Row="4" Grid.Column="0"/>
+
+
+
+        <TextBox x:Name="txtKenar1" Margin="15" FontSize="15" Grid.Row="0" Grid.Column="1"/>
+        <TextBox x:Name="txtKenar2" Margin="15" FontSize="15" Grid.Row="1" Grid.Column="1"/>
+        <TextBox x:Name="txtKenar3" Margin="15" FontSize="15" Grid.Row="2" Grid.Column="1"/>
+
+        <Button x:Name="btnHesapla" Content="Üçgen Çeşidini Bul"  Margin="15" FontSize="15" Grid.Row="3" Grid.Column="1" Click="btnHesapla_Click"/>
+
+    </Grid>
+</Window>

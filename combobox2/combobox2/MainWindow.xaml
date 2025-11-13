@@ -1,0 +1,42 @@
+﻿<Window x:Class="combobox2.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:combobox2"
+        mc:Ignorable="d"
+        Title="MainWindow" Height="450" Width="800">
+    <Grid>
+        <ComboBox x:Name="cbhayvanlar" Height="50" Width="250" Margin="10" VerticalAlignment="Top" HorizontalAlignment="Left">
+            <ComboBoxItem Background="Aqua" Foreground="Red">
+                <StackPanel Orientation="Horizontal">
+                    <CheckBox x:Name="chktavsan" Margin="10" />
+                    <Image Source="tavsan.jpg" Height="30" Margin="10" />
+                    <TextBlock Text="tavşan"/> 
+                </StackPanel>     
+            </ComboBoxItem>
+            <ComboBoxItem Background="Aqua" Foreground="Red">
+                <StackPanel Orientation="Horizontal">
+                    <CheckBox x:Name="chkat" Margin="10" />
+                    <Image Source="at.jpg" Height="30" Margin="10" />
+                    <TextBlock Text="at"/>
+                </StackPanel>
+            </ComboBoxItem>
+
+            <ComboBoxItem Background="Aqua" Foreground="Red">
+                <StackPanel Orientation="Horizontal">
+                    <CheckBox x:Name="chkinek" Margin="10" />
+                    <Image Source="inek.jpg" Height="30" Margin="10" />
+                    <TextBlock Text="inek"/>
+                </StackPanel>
+            </ComboBoxItem>
+            <ComboBoxItem Background="Aqua" Foreground="Red">
+                <StackPanel Orientation="Horizontal">
+                    <CheckBox x:Name="chkkopek" Margin="10" />
+                    <Image Source="kopek.jpg" Height="30" Margin="10" />
+                    <TextBlock Text="Köpek"/>
+                </StackPanel>
+            </ComboBoxItem>
+        </ComboBox>
+    </Grid>
+</Window>

@@ -1,0 +1,35 @@
+﻿<Window x:Class="listbox_kullanimi_4.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:listbox_kullanimi_4"
+        mc:Ignorable="d"
+        Title="MainWindow" Height="450" Width="800">
+    <Grid>
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition/>
+            <ColumnDefinition Width="100"/>
+            <ColumnDefinition/>
+        </Grid.ColumnDefinitions>
+
+        <ListBox x:Name="lbsol">
+            <ListBoxItem> AAA</ListBoxItem>
+            <ListBoxItem> BBB</ListBoxItem>
+            <ListBoxItem> CCC</ListBoxItem>
+        </ListBox>
+        <ListBox x:Name="lbsag" Grid.Column="2">
+            <ListBoxItem>DDD</ListBoxItem>
+            <ListBoxItem>EEE</ListBoxItem>
+            <ListBoxItem>FFF</ListBoxItem>
+        </ListBox>
+
+        <StackPanel VerticalAlignment="Center" Orientation="Vertical" Grid.Column="1">
+              <Button x:Name="btnsolaaktar" Content="sola aktar" Margin="10" Click="btnsolaaktar_Click"/>
+              <Button x:Name="btnsagaaktar" Content="saga aktar"  Margin="10" Click="btnsagaaktar_Click"/>
+        </StackPanel>
+      
+
+
+    </Grid>
+</Window>
